@@ -1,0 +1,8 @@
+{
+  "source": "chriamue/bird-species-classifier",
+  "url": "https://huggingface.co/chriamue/bird-species-classifier",
+  "revision": "c8b211833491b1032250462c2b7e53e02f4de336",
+  "license": "MIT",
+  "architecture": "EfficientNet-B2",
+  "classCount": 525
+}

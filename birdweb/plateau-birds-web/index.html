@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090b0d">
+  <meta name="description" content="青藏高原鸟类智能交互平台。浏览鸟类图鉴，观察真实影像中的形态差异，上传照片或通过问答了解物种。">
+  <title>青藏高原鸟类智能交互平台</title>
+  <link rel="icon" href="./assets/brand.svg">
+  <link rel="preload" as="image" href="./assets/title-metal.svg">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./exhibition.css">
+</head>
+<body>
+  <a class="skip-link" href="#home-title">跳至主要内容</a>
+  <header class="app-header">
+    <button class="brand" data-action="home" aria-label="返回首页"><img src="./assets/brand.svg" width="40" height="36" alt=""><strong id="brand-name"></strong></button>
+    <nav aria-label="快捷入口">
+      <button class="glass atlas-link" data-action="explore">鸟类图鉴</button>
+      <button class="glass" data-action="upload">上传识鸟</button>
+      <button class="glass" data-action="chat">AI问答 <svg class="chat-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5h14v9H10l-4 3v-3H5z"/></svg></button>
+      <button class="glass" data-action="tech">技术解读</button>
+    </nav>
+  </header>
+  <main id="app">
+    <section id="home" aria-label="首页">
+      <div class="home-composition">
+        <div class="light-field" aria-hidden="true"></div>
+        <img class="mountain-layer" src="./assets/mountain.webp" alt="" aria-hidden="true" decoding="async">
+        <div id="photo-streams" aria-label="鸟类影像，可点击查看"></div>
+        <div class="home-copy">
+          <h1 id="home-title" tabindex="-1"><img id="title-mark" src="./assets/title-metal.svg" width="478" height="205" alt="高原之上，与鸟相遇"></h1>
+          <div class="home-actions"><p>沿着光的方向，<br>走近每一片羽毛的故事。</p></div>
+        </div>
+        <footer class="home-footer"><button id="stream-toggle" class="glass" aria-pressed="false"><span aria-hidden="true">Ⅱ</span> <span>暂停影流</span></button><small>青藏高原鸟类智能交互平台</small></footer>
+        <button class="glass" id="replay-opening" title="重新观看开场动画"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v5h5"/><path d="M4.8 8.5a8 8 0 1 1-.5 6"/></svg>重播开场</button>
+        <canvas id="opening-canvas" aria-hidden="true" hidden></canvas><button class="glass" id="skip-opening" hidden>跳过开场 ↗</button>
+      </div>
+    </section>
+    <section id="explore" hidden aria-label="鸟类空间探索">
+      <div class="environment" aria-hidden="true"><div class="horizon-glow"></div><div class="ridge ridge-back"></div><div class="ridge ridge-front"></div><div class="floor-orbit orbit-one"></div><div class="floor-orbit orbit-two"></div></div>
+      <div class="scene-intro"><p class="eyebrow">鸟类图鉴</p><h1>探索空间</h1><button class="glass atlas-search" data-action="search">搜索物种 ⌕</button></div>
+      <div id="scene" class="scene" tabindex="0" aria-label="左右拖动或使用方向键浏览鸟类，回车查看当前物种"></div>
+      <div class="scene-caption"><span id="habitat-label" class="eyebrow"></span><h2 id="bird-name"></h2><p id="bird-latin" class="latin"></p><button id="enter-bird" class="text-action" data-action="detail">走近观察 <span aria-hidden="true">↗</span></button></div>
+      <div class="scene-bottom"><div class="position"><span id="position-number">01</span><span class="position-line"></span><span id="position-total">05</span><small>探索空间</small></div><div class="scene-controls"><button class="circle-button" data-action="prev" aria-label="上一只鸟">←</button><div id="scene-dots" class="scene-dots" aria-label="选择鸟类"></div><button class="circle-button" data-action="next" aria-label="下一只鸟">→</button></div><p id="gesture-hint">左右拖动探索 <span aria-hidden="true">⟷</span> 点击主体走近</p></div>
+    </section>
+    <section id="workspace" class="workspace" hidden aria-label="鸟类工作区"></section>
+  </main>
+  <div id="status" class="sr-only" role="status" aria-live="polite"></div>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script src="./config.js"></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
+

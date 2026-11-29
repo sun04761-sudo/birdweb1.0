@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="478" height="205" viewBox="0 0 478 205" role="img" aria-labelledby="name">
+  <title id="name">高原之上，与鸟相遇</title>
+  <defs>
+    <!-- Original lettering on a 96-unit grid. Raked terminals and open joints echo the wing profile. -->
+    <g id="letters" fill-rule="evenodd">
+      <!-- 高 -->
+      <path d="M39 2h13l7 10H46z M6 15h83l-7 8H2z
+               M17 27h59v18l-5 5H17z M28 34v9h37v-9z
+               M4 55h83v35l-6 6H68l3-8h5V63H16v26l-12 7z
+               M24 68h42v18H24z M34 74v6h22v-6z"/>
+      <!-- 原 -->
+      <path transform="translate(106)" d="M9 7h79l-7 9H21v42L16 81 3 95l4-24 2-18z
+               M44 18h14l-5 8h27v32l-6 7H60v23l-7 7H38l4-9h6V65H27V26h13z
+               M38 33v8h31v-8z M38 48v10h31V48z
+               M30 71h13L27 90H15z M65 71h12l15 18H78z"/>
+      <!-- 之 -->
+      <path transform="translate(211)" d="M36 3h15l11 16H46z M12 27h67v8L34 73l-12-4 40-33H5z
+               M2 86l17-16 14 4 18 8h40l-8 11H46L21 82 9 94z"/>
+      <!-- 上 -->
+      <path transform="translate(315)" d="M41 5l13-4v34h31l-6 9H54v35H41z
+               M5 83h88l-7 10H0z"/>
+      <!-- Comma -->
+      <path d="M420 77h11v10l-11 13-5-3 6-11h-5z"/>
+      <!-- 与 -->
+      <path transform="translate(34 108)" d="M23 3l13-3-3 14h53l-7 9H31l-3 16h55l-4 43-9 10H49l4-10h14l3-33H14z
+               M6 59h56l-6 9H1z"/>
+      <!-- 鸟 -->
+      <path transform="translate(139 108)" d="M42 1h14l-7 9h26l-3 26-7 7H51l4-8h6l2-17H31v32H19V10h17z
+               M38 22l13 4 5 9-17-5z M19 54h68l-5 29-8 9H55l4-9h12l4-20H19z
+               M6 69h56l-6 9H1z"/>
+      <!-- 相 -->
+      <path transform="translate(244 108)" d="M20 4l11-4v19h14l-5 8h-9v8l14 15-3 11-11-15v44l-11 5V49L3 72V56l16-29H1l5-8h14z
+               M49 6h40v78l-7 8H49z M60 15v16h17V15z M60 40v16h17V40z M60 65v17h17V65z"/>
+      <!-- 遇 -->
+      <path transform="translate(349 108)" d="M4 6h13l13 15H17z M4 33h20v36l12 10 12 4h48l-7 9H45l-17-6-10-8L3 92V79l10-11V42H0z
+               M33 5h49v29l-5 5H63v6h26v27l-5 6H73l2-7h4V52H63v9l5-1-2-5h6l5 13-7 1-1-3-23 5v-8l7-1V52H41v20l-10 5V45h22v-6H33z
+               M42 12v7h11v-7z M63 12v7h10v-7z M42 25v7h11v-7z M63 25v7h10v-7z"/>
+    </g>
+    <linearGradient id="titanium" x1="0" y1="0" x2=".24" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fafcfd"/><stop offset=".13" stop-color="#d1dbe2"/>
+      <stop offset=".30" stop-color="#a2b1bd"/><stop offset=".44" stop-color="#e0e8ee"/>
+      <stop offset=".485" stop-color="#fafcfe"/><stop offset=".505" stop-color="#aabac7"/>
+      <stop offset=".69" stop-color="#8f9eac"/><stop offset=".85" stop-color="#c6d0d8"/><stop offset="1" stop-color="#edf1f3"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(4 2)">
+    <use xlink:href="#letters" transform="translate(.55 1.35)" fill="#616e7a"/>
+    <use xlink:href="#letters" transform="translate(0 -.4)" fill="#f3f7fa" stroke="#ecf3f8" stroke-width=".35"/>
+    <use xlink:href="#letters" fill="url(#titanium)"/>
+  </g>
+</svg>
